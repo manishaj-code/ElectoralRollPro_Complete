@@ -1,0 +1,7 @@
+# Python 3.11 recommended
+PyMuPDF==1.25.3
+Pillow==11.1.0
+numpy==1.26.4
+openpyxl==3.1.5
+paddlepaddle==2.6.2
+paddleocr==2.7.3

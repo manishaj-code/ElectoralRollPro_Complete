@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: electoralroll-pro
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATA_DIR
+        value: /var/data
+      - key: PYTHON_BIN
+        value: /opt/venv/bin/python
+      - key: POLL_SECONDS
+        value: "5"
+      - key: STABLE_SECONDS
+        value: "3"
+      - key: BATCH_SIZE
+        value: "1"
+      - key: RENDER_DPI
+        value: "180"
+    disk:
+      name: electoralroll-pro-data
+      mountPath: /var/data
+      sizeGB: 20
